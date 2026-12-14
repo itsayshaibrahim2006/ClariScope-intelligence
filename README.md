@@ -18,7 +18,7 @@ Login Details| Demo Credentials
 📧 Email| "judge@clariscope.com"
 🔐 Password| "ClariScope@123"
 
-🌐 Live Website: "OPEN CLARISCOPE" (YOUR_VERCEL_DEPLOYMENT_URL)
+🌐 Live Website: https://clari-scope-intelligence.vercel.app/
 
 ⚠️ Ensure this demo account and password are configured in the deployed application before judging.»
 
