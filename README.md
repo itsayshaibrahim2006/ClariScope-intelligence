@@ -111,7 +111,7 @@ Feature| Description
 
 1. Clone the repository
 
-git clone https://github.com/itsayshaibrahim2006/CLARISCOPE.git
+https://github.com/itsayshaibrahim2006/ClariScope-intelligence
 cd CLARISCOPE
 
 2. Install dependencies
