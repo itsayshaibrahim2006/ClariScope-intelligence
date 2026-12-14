@@ -25,8 +25,8 @@ Turning Unclear Requirements into Clear Decisions.
 Use these credentials to explore ClariScope without creating a new account.
 
 Login Details| Demo Credentials
-📧 Email| "judge@clariscope.com"
-🔐 Password| "ClariScope@123"
+📧 Email| "judge@gmail.com
+🔐 Password| judge12345678
 
 🌐 Live Website: https://clari-scope-intelligence.vercel.app/
 
